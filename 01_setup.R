@@ -40,3 +40,7 @@ materi  <- c("APD",  "ECL",  "SHW",  "NEM",  "FCX",  "NUE")
 
 realest <- c("SPG",  "PLD",  "AMT",  "PSA",  "WELL", "O")
 utils   <- c("DUK",  "SO",   "D",    "AEP",  "EXC",  "NEE")
+
+sector_names <- c("Technology", "Communication", "Cons. Discretionary",
+                  "Cons. Staples", "Energy", "Financials", "Health Care",
+                  "Industrials", "Materials", "Real Estate", "Utilities")
