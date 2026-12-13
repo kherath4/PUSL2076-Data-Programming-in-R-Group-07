@@ -73,3 +73,10 @@ events <- data.frame(
 events
 events$event[2]       
 events[2, ]
+
+#Settings
+start_date   <- "2004-01-01"  
+end_date     <- "2024-12-31"   
+trading_days <- 252            
+k_default    <- 11             
+n_sim        <- 1000 
