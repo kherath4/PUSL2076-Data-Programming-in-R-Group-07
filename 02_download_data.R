@@ -36,3 +36,26 @@ download_one <- function(ticker) {
 download_one("MSFT")
 list.files("data/raw")
 head(read.csv("data/raw/MSFT.csv"))
+
+all_tickers <- c(universe$ticker, market_symbol)
+length(all_tickers)              
+
+failed <- c()                   
+
+for (tk in all_tickers) {
+  file_path <- paste0("data/raw/", tk, ".csv")
+  
+  if (file.exists(file_path)) {
+    next                        
+  }
+  
+  cat("Downloading", tk, "...\n")
+  ok <- download_one(tk)
+  
+  if (ok == FALSE) {
+    cat("   FAILED:", tk, "\n")
+    failed <- c(failed, tk)   
+  }
+  
+  Sys.sleep(1)                  
+}
