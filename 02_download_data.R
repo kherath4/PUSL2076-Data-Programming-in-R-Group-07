@@ -76,3 +76,6 @@ for (i in 1:nrow(log_table)) {
     log_table$last_date[i]  <- d$date[nrow(d)]
   }
 }
+
+View(log_table)
+write.csv(log_table, "outputs/tables/download_log.csv", row.names = FALSE)
