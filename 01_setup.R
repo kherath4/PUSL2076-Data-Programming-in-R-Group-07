@@ -60,3 +60,16 @@ sum(duplicated(universe$ticker))
 
 
 market_symbol <- "SPY"
+
+# Crisis events (train window vs test windows)
+events <- data.frame(
+  event       = c("GFC 2008",   "COVID 2020", "Bear 2022"),
+  train_start = c("2004-01-01", "2015-01-01", "2017-01-01"),
+  train_end   = c("2007-09-30", "2019-12-31", "2021-12-31"),
+  test_start  = c("2007-10-09", "2020-02-19", "2022-01-03"),
+  test_end    = c("2009-03-09", "2020-04-30", "2022-10-14"),
+  stringsAsFactors = FALSE
+)
+events
+events$event[2]       
+events[2, ]
