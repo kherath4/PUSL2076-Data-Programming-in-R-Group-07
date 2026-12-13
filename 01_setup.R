@@ -44,3 +44,10 @@ utils   <- c("DUK",  "SO",   "D",    "AEP",  "EXC",  "NEE")
 sector_names <- c("Technology", "Communication", "Cons. Discretionary",
                   "Cons. Staples", "Energy", "Financials", "Health Care",
                   "Industrials", "Materials", "Real Estate", "Utilities")
+
+universe <- data.frame(
+  sector = rep(sector_names, each = 6),
+  ticker = c(tech, comm, discr, staples, energy, finance,
+             health, indust, materi, realest, utils),
+  stringsAsFactors = FALSE
+)
