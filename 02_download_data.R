@@ -32,3 +32,7 @@ download_one <- function(ticker) {
   write.csv(out, paste0("data/raw/", ticker, ".csv"), row.names = FALSE)
   return(TRUE)                  
 }
+
+download_one("MSFT")
+list.files("data/raw")
+head(read.csv("data/raw/MSFT.csv"))
