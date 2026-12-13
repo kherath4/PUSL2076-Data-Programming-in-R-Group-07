@@ -25,4 +25,18 @@ dir.create("outputs",         showWarnings = FALSE)
 dir.create("outputs/figures", showWarnings = FALSE)   
 dir.create("outputs/tables",  showWarnings = FALSE)   
 
-list.files()  
+list.files()
+
+tech    <- c("AAPL", "MSFT", "ORCL", "IBM",  "INTC", "CSCO")
+
+comm    <- c("T",    "VZ",   "CMCSA","DIS",  "OMC",  "TTWO")
+discr   <- c("HD",   "MCD",  "NKE",  "LOW",  "SBUX", "GPC")
+staples <- c("PG",   "KO",   "PEP",  "WMT",  "CL",   "KMB")
+energy  <- c("XOM",  "CVX",  "COP",  "SLB",  "OXY",  "HAL")
+finance <- c("JPM",  "BAC",  "WFC",  "GS",   "AXP",  "USB")
+health  <- c("JNJ",  "PFE",  "MRK",  "ABT",  "UNH",  "AMGN")
+indust  <- c("CAT",  "GE",   "HON",  "UPS",  "MMM",  "BA")
+materi  <- c("APD",  "ECL",  "SHW",  "NEM",  "FCX",  "NUE")
+
+realest <- c("SPG",  "PLD",  "AMT",  "PSA",  "WELL", "O")
+utils   <- c("DUK",  "SO",   "D",    "AEP",  "EXC",  "NEE")
