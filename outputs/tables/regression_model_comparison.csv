@@ -1,0 +1,13 @@
+"event","model","adj_r2","AIC"
+"GFC 2008","beta only",0.122,-30.4
+"GFC 2008","beta+downbeta+vol+avgcor",0.209,-34.4
+"GFC 2008","sector only",0.332,-40.5
+"GFC 2008","sector + beta",0.382,-44.8
+"COVID 2020","beta only",0.013,-46
+"COVID 2020","beta+downbeta+vol+avgcor",-0.009,-41.7
+"COVID 2020","sector only",0.395,-70.3
+"COVID 2020","sector + beta",0.42,-72.3
+"Bear 2022","beta only",0.054,29.2
+"Bear 2022","beta+downbeta+vol+avgcor",0.199,21
+"Bear 2022","sector only",0.676,-33.5
+"Bear 2022","sector + beta",0.67,-31.5
