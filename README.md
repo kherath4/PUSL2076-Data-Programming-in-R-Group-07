@@ -220,12 +220,3 @@ build 300 portfolios per strategy, measure maximum drawdown in the next calendar
 ---
 
 
-## 12. Team and Acknowledgements
-
-**Group [number]**
-
-| Name | Student ID | Contribution |
-|---|---|---|
-| [Name] | [ID] | [e.g. data preparation and EDA] |
-| [Name] | [ID] | [e.g. clustering and evaluation] |
-| [Name] | [ID] | [e.g. report and visualisation] |
