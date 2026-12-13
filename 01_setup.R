@@ -80,3 +80,10 @@ end_date     <- "2024-12-31"
 trading_days <- 252            
 k_default    <- 11             
 n_sim        <- 1000 
+
+write.csv(universe, "data/universe.csv", row.names = FALSE)
+write.csv(events,   "data/events.csv",   row.names = FALSE)
+
+cat("Setup finished:", nrow(universe), "stocks,",
+    length(unique(universe$sector)), "sectors,",
+    nrow(events), "crisis events\n")
