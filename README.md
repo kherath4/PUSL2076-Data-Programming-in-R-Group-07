@@ -1,6 +1,6 @@
 # Sector Labels vs Behaviour Clusters: Which Portfolio Survives a Crash?
 
-**PUSL2076 Data Programming in R, Coursework C1 (Group [07])**
+**PUSL2076 Data Programming in R, Coursework C1 (Group 07)**
 
 An R project that tests whether grouping stocks by how they actually behave (statistical
 clusters) produces more crash-resistant portfolios than grouping them by official GICS sector.
