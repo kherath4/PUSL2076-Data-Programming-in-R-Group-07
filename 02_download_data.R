@@ -59,3 +59,20 @@ for (tk in all_tickers) {
   
   Sys.sleep(1)                  
 }
+
+cat("\nFinished. Failed tickers:", failed, "\n")
+length(list.files("data/raw")) 
+
+log_table <- data.frame(ticker = all_tickers, n_rows = NA,
+                        first_date = NA, last_date = NA,
+                        stringsAsFactors = FALSE)
+
+for (i in 1:nrow(log_table)) {
+  f <- paste0("data/raw/", log_table$ticker[i], ".csv")
+  if (file.exists(f)) {
+    d <- read.csv(f, stringsAsFactors = FALSE)
+    log_table$n_rows[i]     <- nrow(d)
+    log_table$first_date[i] <- d$date[1]
+    log_table$last_date[i]  <- d$date[nrow(d)]
+  }
+}
