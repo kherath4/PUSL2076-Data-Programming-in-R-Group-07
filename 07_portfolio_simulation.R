@@ -97,7 +97,7 @@ for (i in 1:nrow(events)) {
   ed <- get_event_data(stock_ret, market_ret, events[i, ])
   for (method in c("corr_hc", "feat_km")) {
     cat("Running", events$event[i], "/", method, "...\n")
-    s <- run_sims(ed, method, k = K, n_sim = n_sim)     # n_sim = 1000 (from File 1)
+    s <- run_sims(ed, method, k = K, n_sim = n_sim)     
     s$event  <- events$event[i]
     s$method <- ifelse(method == "corr_hc", "Correlation clusters", "Feature clusters")
     all_sims <- rbind(all_sims, s)
