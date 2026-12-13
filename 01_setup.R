@@ -17,3 +17,12 @@ library(corrplot)
 library(cluster)
 library(mclust)
 library(caTools)
+
+dir.create("data",            showWarnings = FALSE)
+dir.create("data/raw",        showWarnings = FALSE)   
+dir.create("data/processed",  showWarnings = FALSE) 
+dir.create("outputs",         showWarnings = FALSE)
+dir.create("outputs/figures", showWarnings = FALSE)   
+dir.create("outputs/tables",  showWarnings = FALSE)   
+
+list.files()  
