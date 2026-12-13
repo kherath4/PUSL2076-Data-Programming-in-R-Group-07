@@ -1,0 +1,199 @@
+"event","ticker","sector","hc_cluster","km_cluster"
+"GFC 2008","AAPL","Technology",1,2
+"GFC 2008","MSFT","Technology",2,6
+"GFC 2008","ORCL","Technology",2,10
+"GFC 2008","IBM","Technology",2,6
+"GFC 2008","INTC","Technology",2,10
+"GFC 2008","CSCO","Technology",2,10
+"GFC 2008","T","Communication",3,7
+"GFC 2008","VZ","Communication",3,6
+"GFC 2008","CMCSA","Communication",2,10
+"GFC 2008","DIS","Communication",3,10
+"GFC 2008","OMC","Communication",3,6
+"GFC 2008","TTWO","Communication",4,8
+"GFC 2008","HD","Cons. Discretionary",3,10
+"GFC 2008","MCD","Cons. Discretionary",5,7
+"GFC 2008","NKE","Cons. Discretionary",6,6
+"GFC 2008","LOW","Cons. Discretionary",3,10
+"GFC 2008","SBUX","Cons. Discretionary",5,10
+"GFC 2008","GPC","Cons. Discretionary",3,9
+"GFC 2008","PG","Cons. Staples",3,1
+"GFC 2008","KO","Cons. Staples",3,1
+"GFC 2008","PEP","Cons. Staples",3,1
+"GFC 2008","WMT","Cons. Staples",3,6
+"GFC 2008","CL","Cons. Staples",3,1
+"GFC 2008","KMB","Cons. Staples",3,1
+"GFC 2008","XOM","Energy",7,5
+"GFC 2008","CVX","Energy",7,7
+"GFC 2008","COP","Energy",7,3
+"GFC 2008","SLB","Energy",7,3
+"GFC 2008","OXY","Energy",7,3
+"GFC 2008","HAL","Energy",7,3
+"GFC 2008","JPM","Financials",3,5
+"GFC 2008","BAC","Financials",3,9
+"GFC 2008","WFC","Financials",3,9
+"GFC 2008","GS","Financials",3,5
+"GFC 2008","AXP","Financials",3,5
+"GFC 2008","USB","Financials",3,9
+"GFC 2008","JNJ","Health Care",8,1
+"GFC 2008","PFE","Health Care",8,4
+"GFC 2008","MRK","Health Care",8,4
+"GFC 2008","ABT","Health Care",8,6
+"GFC 2008","UNH","Health Care",9,4
+"GFC 2008","AMGN","Health Care",10,4
+"GFC 2008","CAT","Industrials",3,3
+"GFC 2008","GE","Industrials",3,9
+"GFC 2008","HON","Industrials",3,7
+"GFC 2008","UPS","Industrials",3,6
+"GFC 2008","MMM","Industrials",3,6
+"GFC 2008","BA","Industrials",3,7
+"GFC 2008","APD","Materials",3,5
+"GFC 2008","ECL","Materials",3,7
+"GFC 2008","SHW","Materials",3,7
+"GFC 2008","NEM","Materials",7,4
+"GFC 2008","FCX","Materials",7,11
+"GFC 2008","NUE","Materials",7,11
+"GFC 2008","SPG","Real Estate",3,7
+"GFC 2008","PLD","Real Estate",3,7
+"GFC 2008","AMT","Real Estate",11,3
+"GFC 2008","PSA","Real Estate",3,7
+"GFC 2008","WELL","Real Estate",3,6
+"GFC 2008","O","Real Estate",3,5
+"GFC 2008","DUK","Utilities",3,7
+"GFC 2008","SO","Utilities",3,9
+"GFC 2008","D","Utilities",3,6
+"GFC 2008","AEP","Utilities",3,9
+"GFC 2008","EXC","Utilities",3,7
+"GFC 2008","NEE","Utilities",3,7
+"COVID 2020","AAPL","Technology",1,7
+"COVID 2020","MSFT","Technology",1,7
+"COVID 2020","ORCL","Technology",1,10
+"COVID 2020","IBM","Technology",1,10
+"COVID 2020","INTC","Technology",1,6
+"COVID 2020","CSCO","Technology",1,7
+"COVID 2020","T","Communication",2,11
+"COVID 2020","VZ","Communication",2,11
+"COVID 2020","CMCSA","Communication",3,10
+"COVID 2020","DIS","Communication",3,10
+"COVID 2020","OMC","Communication",3,10
+"COVID 2020","TTWO","Communication",4,5
+"COVID 2020","HD","Cons. Discretionary",1,1
+"COVID 2020","MCD","Cons. Discretionary",5,9
+"COVID 2020","NKE","Cons. Discretionary",1,9
+"COVID 2020","LOW","Cons. Discretionary",1,6
+"COVID 2020","SBUX","Cons. Discretionary",5,9
+"COVID 2020","GPC","Cons. Discretionary",1,10
+"COVID 2020","PG","Cons. Staples",6,11
+"COVID 2020","KO","Cons. Staples",6,11
+"COVID 2020","PEP","Cons. Staples",6,11
+"COVID 2020","WMT","Cons. Staples",7,11
+"COVID 2020","CL","Cons. Staples",6,11
+"COVID 2020","KMB","Cons. Staples",6,11
+"COVID 2020","XOM","Energy",8,10
+"COVID 2020","CVX","Energy",8,10
+"COVID 2020","COP","Energy",8,4
+"COVID 2020","SLB","Energy",8,4
+"COVID 2020","OXY","Energy",8,4
+"COVID 2020","HAL","Energy",8,4
+"COVID 2020","JPM","Financials",1,7
+"COVID 2020","BAC","Financials",1,7
+"COVID 2020","WFC","Financials",1,10
+"COVID 2020","GS","Financials",1,6
+"COVID 2020","AXP","Financials",1,10
+"COVID 2020","USB","Financials",1,1
+"COVID 2020","JNJ","Health Care",9,11
+"COVID 2020","PFE","Health Care",9,11
+"COVID 2020","MRK","Health Care",9,9
+"COVID 2020","ABT","Health Care",9,1
+"COVID 2020","UNH","Health Care",9,9
+"COVID 2020","AMGN","Health Care",9,6
+"COVID 2020","CAT","Industrials",1,6
+"COVID 2020","GE","Industrials",10,4
+"COVID 2020","HON","Industrials",1,1
+"COVID 2020","UPS","Industrials",1,10
+"COVID 2020","MMM","Industrials",1,10
+"COVID 2020","BA","Industrials",1,7
+"COVID 2020","APD","Materials",1,1
+"COVID 2020","ECL","Materials",1,1
+"COVID 2020","SHW","Materials",1,9
+"COVID 2020","NEM","Materials",11,2
+"COVID 2020","FCX","Materials",8,3
+"COVID 2020","NUE","Materials",8,6
+"COVID 2020","SPG","Real Estate",6,11
+"COVID 2020","PLD","Real Estate",6,9
+"COVID 2020","AMT","Real Estate",6,9
+"COVID 2020","PSA","Real Estate",6,8
+"COVID 2020","WELL","Real Estate",6,8
+"COVID 2020","O","Real Estate",6,8
+"COVID 2020","DUK","Utilities",6,8
+"COVID 2020","SO","Utilities",6,8
+"COVID 2020","D","Utilities",6,8
+"COVID 2020","AEP","Utilities",6,8
+"COVID 2020","EXC","Utilities",6,8
+"COVID 2020","NEE","Utilities",6,8
+"Bear 2022","AAPL","Technology",1,9
+"Bear 2022","MSFT","Technology",1,9
+"Bear 2022","ORCL","Technology",1,4
+"Bear 2022","IBM","Technology",2,1
+"Bear 2022","INTC","Technology",1,10
+"Bear 2022","CSCO","Technology",1,7
+"Bear 2022","T","Communication",3,1
+"Bear 2022","VZ","Communication",3,2
+"Bear 2022","CMCSA","Communication",2,1
+"Bear 2022","DIS","Communication",2,1
+"Bear 2022","OMC","Communication",2,1
+"Bear 2022","TTWO","Communication",4,6
+"Bear 2022","HD","Cons. Discretionary",5,7
+"Bear 2022","MCD","Cons. Discretionary",5,8
+"Bear 2022","NKE","Cons. Discretionary",5,4
+"Bear 2022","LOW","Cons. Discretionary",5,9
+"Bear 2022","SBUX","Cons. Discretionary",5,7
+"Bear 2022","GPC","Cons. Discretionary",2,1
+"Bear 2022","PG","Cons. Staples",6,8
+"Bear 2022","KO","Cons. Staples",6,8
+"Bear 2022","PEP","Cons. Staples",6,8
+"Bear 2022","WMT","Cons. Staples",7,2
+"Bear 2022","CL","Cons. Staples",6,2
+"Bear 2022","KMB","Cons. Staples",6,2
+"Bear 2022","XOM","Energy",2,1
+"Bear 2022","CVX","Energy",2,10
+"Bear 2022","COP","Energy",2,5
+"Bear 2022","SLB","Energy",2,3
+"Bear 2022","OXY","Energy",2,11
+"Bear 2022","HAL","Energy",2,11
+"Bear 2022","JPM","Financials",2,10
+"Bear 2022","BAC","Financials",2,10
+"Bear 2022","WFC","Financials",2,10
+"Bear 2022","GS","Financials",2,10
+"Bear 2022","AXP","Financials",2,10
+"Bear 2022","USB","Financials",2,10
+"Bear 2022","JNJ","Health Care",8,8
+"Bear 2022","PFE","Health Care",8,2
+"Bear 2022","MRK","Health Care",8,2
+"Bear 2022","ABT","Health Care",8,4
+"Bear 2022","UNH","Health Care",8,7
+"Bear 2022","AMGN","Health Care",8,8
+"Bear 2022","CAT","Industrials",2,7
+"Bear 2022","GE","Industrials",2,3
+"Bear 2022","HON","Industrials",2,7
+"Bear 2022","UPS","Industrials",9,4
+"Bear 2022","MMM","Industrials",2,1
+"Bear 2022","BA","Industrials",2,5
+"Bear 2022","APD","Materials",5,7
+"Bear 2022","ECL","Materials",5,7
+"Bear 2022","SHW","Materials",5,4
+"Bear 2022","NEM","Materials",10,6
+"Bear 2022","FCX","Materials",2,5
+"Bear 2022","NUE","Materials",2,10
+"Bear 2022","SPG","Real Estate",11,5
+"Bear 2022","PLD","Real Estate",6,7
+"Bear 2022","AMT","Real Estate",6,4
+"Bear 2022","PSA","Real Estate",6,2
+"Bear 2022","WELL","Real Estate",11,10
+"Bear 2022","O","Real Estate",11,1
+"Bear 2022","DUK","Utilities",6,8
+"Bear 2022","SO","Utilities",6,8
+"Bear 2022","D","Utilities",6,8
+"Bear 2022","AEP","Utilities",6,2
+"Bear 2022","EXC","Utilities",6,7
+"Bear 2022","NEE","Utilities",6,4
