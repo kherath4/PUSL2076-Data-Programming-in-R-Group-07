@@ -183,7 +183,7 @@ ggsave("outputs/figures/regression_model_comparison.png", p, width = 11, height 
 
 
 
-# Train the models on the 2008 crash only, then use predict() to forecast how every stock does in COVID 2020, using the stocks' COVID-era features. Compare with what really happened.
+# Train the models on the 2008 crash only, then use predict() to forecast how every stock does in COVID 2020, using the stocks' COVID-era features.
 # Spearman correlation (1 = ranks all stocks perfectly, 0 = no skill).
 
 gfc <- all_feat[all_feat$event == "GFC 2008", ]
