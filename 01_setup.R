@@ -51,3 +51,12 @@ universe <- data.frame(
              health, indust, materi, realest, utils),
   stringsAsFactors = FALSE
 )
+
+View(universe)              
+head(universe, 10)        
+nrow(universe)              
+table(universe$sector)      
+sum(duplicated(universe$ticker))   
+
+
+market_symbol <- "SPY"
