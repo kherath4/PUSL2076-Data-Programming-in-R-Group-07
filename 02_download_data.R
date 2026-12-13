@@ -79,3 +79,8 @@ for (i in 1:nrow(log_table)) {
 
 View(log_table)
 write.csv(log_table, "outputs/tables/download_log.csv", row.names = FALSE)
+
+#quality checks
+log_table[is.na(log_table$n_rows), ]            
+log_table[log_table$first_date > "2004-01-15", ] 
+summary(log_table$n_rows)
