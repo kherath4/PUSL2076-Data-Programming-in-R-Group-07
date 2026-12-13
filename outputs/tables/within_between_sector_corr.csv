@@ -1,0 +1,13 @@
+"event","window","pairs","rho"
+"GFC 2008","Calm (train)","within sector",0.446
+"GFC 2008","Calm (train)","between sectors",0.274
+"GFC 2008","Crash (test)","within sector",0.677
+"GFC 2008","Crash (test)","between sectors",0.543
+"COVID 2020","Calm (train)","within sector",0.522
+"COVID 2020","Calm (train)","between sectors",0.292
+"COVID 2020","Crash (test)","within sector",0.791
+"COVID 2020","Crash (test)","between sectors",0.684
+"Bear 2022","Calm (train)","within sector",0.591
+"Bear 2022","Calm (train)","between sectors",0.414
+"Bear 2022","Crash (test)","within sector",0.592
+"Bear 2022","Crash (test)","between sectors",0.358
